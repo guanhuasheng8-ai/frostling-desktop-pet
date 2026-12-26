@@ -8,7 +8,7 @@
 
 [![下载霜翎 v2.0.0 Windows x64 便携版](docs/download.svg)](https://github.com/guanhuasheng8-ai/frostling-desktop-pet/releases/download/v2.0.0/Frostling-v2.0.0-Windows-x64.zip)
 
-[下载 Windows x64 便携版 · 85.8 MiB](https://github.com/guanhuasheng8-ai/frostling-desktop-pet/releases/download/v2.0.0/Frostling-v2.0.0-Windows-x64.zip)　·　[看 70 秒动作演示](docs/motion.mp4)　·　[版本说明与校验值](https://github.com/guanhuasheng8-ai/frostling-desktop-pet/releases/tag/v2.0.0)
+[下载 Windows x64 便携版 · 85.8 MiB](https://github.com/guanhuasheng8-ai/frostling-desktop-pet/releases/download/v2.0.0/Frostling-v2.0.0-Windows-x64.zip)　·　[下载 70 秒演示 · MP4](https://github.com/guanhuasheng8-ai/frostling-desktop-pet/raw/refs/heads/main/docs/motion.mp4)　·　[版本说明与校验值](https://github.com/guanhuasheng8-ai/frostling-desktop-pet/releases/tag/v2.0.0)
 
 简体中文　·　离线运行　·　免安装　·　无需账号、Codex 或额外安装 .NET
 
